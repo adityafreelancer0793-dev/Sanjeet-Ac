@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #0a1d37;
+  --color-accent: #ff7e00;
+  --color-cyan-glow: #00e5ff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
